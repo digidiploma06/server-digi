@@ -1,0 +1,42 @@
+[
+  {
+    "id": "internship_ouhqvd8j",
+    "name": "onkar bansode",
+    "email": "onkarbansode77@gmail.com",
+    "phone": "+918956446484",
+    "collegeName": "gcoeara",
+    "branch": "Computer Engineering",
+    "semester": "4",
+    "type": "Software",
+    "mode": "Hybrid",
+    "duration": "2",
+    "preferredLocation": "Pune",
+    "resumeUrl": "http://localhost:8080/api/materials/proxy/r2/internships/1764407540329_Onkar_Resume_vm3v7p.pdf",
+    "internshipType": "Free",
+    "additionalNotes": "please verify the account...",
+    "source": "public",
+    "userId": null,
+    "createdAt": "2025-11-29T09:12:21.418Z",
+    "viewedAt": "2025-11-29T09:40:00.639Z"
+  },
+  {
+    "id": "internship_uwen94k6",
+    "name": "Onkar Bansode",
+    "email": "onkarbansode77@gmail.com",
+    "phone": "8956446484",
+    "collegeName": "Government Polytechnic, Awasari (Kh.)",
+    "branch": "Computer Engineering",
+    "semester": "5",
+    "type": "Software",
+    "mode": "Hybrid",
+    "duration": "2",
+    "preferredLocation": "pune",
+    "resumeUrl": "http://localhost:8080/api/materials/proxy/r2/internships/1764428237266_Onkar_Resume_c4n3wh.pdf",
+    "internshipType": "Free",
+    "additionalNotes": "free",
+    "source": "dashboard",
+    "userId": "6926c6610d5ab07ff0b81339",
+    "createdAt": "2025-11-29T14:57:17.978Z",
+    "viewedAt": "2025-11-29T14:59:05.407Z"
+  }
+]

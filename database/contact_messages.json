@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1764510139834_nta2bc",
+    "type": "contact",
+    "name": "Sangram Virkar",
+    "email": "justwinanyhow@gmail.com",
+    "phone": "8956446484",
+    "subject": "College Price issue ",
+    "message": "please solve ASAP",
+    "status": "new",
+    "createdAt": "2025-11-30T13:42:19.834Z",
+    "viewedAt": null,
+    "replyHistory": [],
+    "adminAlertEmailSentAt": "2025-11-30T13:42:23.825Z"
+  },
+  {
+    "id": "1762330725385_2odaek",
+    "name": "Onkar Bansode",
+    "email": "onkarbansode77@gmail.com",
+    "subject": "About the prize issue ",
+    "message": "hgfd",
+    "status": "replied",
+    "createdAt": "2025-11-05T08:18:45.385Z",
+    "replies": [
+      {
+        "at": "2025-11-05T08:29:54.714Z",
+        "subject": "Re: About the prize issue ",
+        "body": "adsfsd"
+      }
+    ],
+    "viewedAt": "2025-11-29T06:53:26.374Z"
+  }
+]

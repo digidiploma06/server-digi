@@ -1,0 +1,17 @@
+[
+  {
+    "id": "course_lflukjdb",
+    "title": "New java course",
+    "description": "free on youtube",
+    "branch": "Computer Engineering",
+    "semester": 4,
+    "subject": "JAVA PROGRAMMING",
+    "poster": null,
+    "coverPhoto": "http://localhost:8080/api/materials/proxy/r2/materials/1764427836318_vedika_k27hwq.jpg",
+    "resourceUrl": "https://youtu.be/xTtL8E4LzTQ?si=vzD86L-7wnMSFlGA",
+    "lectures": [],
+    "createdAt": "2025-11-29T14:50:38.269Z",
+    "updatedAt": "2025-11-29T14:50:38.269Z",
+    "createdBy": "6929d9bfff8631586c0c62e0"
+  }
+]
